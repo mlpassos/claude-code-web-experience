@@ -27,6 +27,16 @@ export interface ContactMessage {
    * When the message was sent
    */
   sentAt: Date;
+
+  /**
+   * Service the user is interested in (optional)
+   */
+  serviceId?: string;
+
+  /**
+   * Budget range the user has in mind (optional)
+   */
+  budgetRange?: string;
 }
 
 /**
