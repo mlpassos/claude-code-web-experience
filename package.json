@@ -1,0 +1,36 @@
+{
+  "name": "@mlpassos/monorepo",
+  "version": "0.0.0",
+  "devDependencies": {
+    "@eslint/js": "^9.39.1",
+    "@manypkg/cli": "^0.25.1",
+    "@microsoft/api-documenter": "^7.28.0",
+    "@microsoft/api-extractor": "^7.55.0",
+    "@types/node": "^24.10.0",
+    "eslint": "^9.39.1",
+    "eslint-plugin-react-hooks": "^7.0.1",
+    "eslint-plugin-react-refresh": "^0.4.24",
+    "globals": "^16.5.0",
+    "knip": "^5.69.1",
+    "lerna": "^9.0.1",
+    "prettier": "^3.5.3",
+    "syncpack": "14.0.0-alpha.27",
+    "typescript": "~5.8.3",
+    "typescript-eslint": "^8.46.3"
+  },
+  "private": true,
+  "scripts": {
+    "build": "pnpm --color run -r build",
+    "check": "pnpm --color run -r check",
+    "dev": "./scripts/dev.sh",
+    "format": "prettier --write \"packages/*/{src,tests}/**/*.{ts,tsx}\"",
+    "lint": "eslint packages/*/src/**/* packages/*/tests/**/* && pnpm manifests-lint",
+    "test": "pnpm --color run -r test",
+    "manifests-lint": "pnpm manypkg check",
+    "manifests-fix": "pnpm manypkg fix"
+  },
+  "type": "module",
+  "volta": {
+    "node": "22.21.1"
+  }
+}

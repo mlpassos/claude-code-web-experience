@@ -1,0 +1,35 @@
+projects:
+  - id: "1"
+    title: "TypeScript Monorepo Setup"
+    description: "A comprehensive guide and template for setting up modern TypeScript monorepos"
+    technologies:
+      - TypeScript
+      - pnpm
+      - Lerna
+      - Nx
+    githubUrl: "https://github.com/mlpassos/monorepo-template"
+    createdAt: "2025-01-01"
+    featured: true
+
+  - id: "2"
+    title: "Personal Portfolio Website"
+    description: "Modern portfolio website built with React and Express"
+    technologies:
+      - React
+      - TypeScript
+      - Express
+      - Vite
+    demoUrl: "https://mlpassos.dev"
+    createdAt: "2024-12-15"
+    featured: true
+
+  - id: "3"
+    title: "API Documentation Generator"
+    description: "Automatically generate beautiful API documentation from TypeScript types"
+    technologies:
+      - TypeScript
+      - API Extractor
+      - Markdown
+    githubUrl: "https://github.com/mlpassos/api-docs-gen"
+    createdAt: "2024-11-20"
+    featured: false

@@ -1,0 +1,23 @@
+posts:
+  - id: "1"
+    title: "Building Modern TypeScript Monorepos"
+    excerpt: "Learn how to set up and manage TypeScript monorepos with modern tooling"
+    content: "Full blog post content here..."
+    author: "mlpassos"
+    publishedAt: "2025-01-10"
+    tags:
+      - TypeScript
+      - Monorepo
+      - Development
+    published: true
+
+  - id: "2"
+    title: "Why TypeScript Project References Matter"
+    excerpt: "Understanding the benefits of TypeScript project references for build performance"
+    content: "Full blog post content here..."
+    author: "mlpassos"
+    publishedAt: "2025-01-05"
+    tags:
+      - TypeScript
+      - Performance
+    published: true
